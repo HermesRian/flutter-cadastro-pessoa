@@ -1,0 +1,22 @@
+name: cadastro_pessoas
+description: App simples para cadastrar pessoas
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.2    
+  sqflite_common_ffi_web: ^0.4.2   
+  path: ^1.8.3
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
